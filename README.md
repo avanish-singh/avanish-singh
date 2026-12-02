@@ -1,7 +1,7 @@
 ## Avanish Kumar Singh
 
 Ph.D. candidate at **IIT Hyderabad** (graduating May 2027), working on **physics-informed machine learning and neural PDE solvers**.
-I build ML surrogates that replace slow physics simulators (Schrödinger–Poisson, NEGF quantum transport, heat conduction), returning the converged solution in milliseconds, and I test them on data well outside their training range.
+I build ML surrogates that replace slow physics simulators (Schrödinger–Poisson, NEGF quantum transport, heat conduction), returning the converged solution in a fraction of a second, and I test them on data well outside their training range.
 
 **Currently working on:** a thermal surrogate for 3D chip packaging with Google · operator learning (FNO, GNN) for quantum transport · RL-accelerated self-consistent solvers
 
