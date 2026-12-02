@@ -19,10 +19,16 @@ I build ML surrogates that replace slow physics simulators (Schrödinger–Poiss
 - **Real Time Simulations of Advanced MOSFETs**: EUROSOI-ULIS 2026; under review at *Solid-State Electronics* · [preprint](https://doi.org/10.2139/ssrn.7398600)
 - **Accurate and fast electrostatic simulation of double gate FETs using deep neural network**: IEEE EDTM 2024 · [DOI](https://doi.org/10.1109/EDTM58488.2024.10511954)
 
+### ML practice
+
+[![TensorTonic stats](https://www.tensortonic.com/api/badge/avi_01071999.svg)](https://www.tensortonic.com/profile/avi_01071999)
+
+I implement ML and math-for-ML algorithms from scratch on [TensorTonic](https://www.tensortonic.com/profile/avi_01071999). My verified solutions are in [TensorTonic-Solutions](https://github.com/avanish-singh/TensorTonic-Solutions).
+
 ### Tools
 
 Python · PyTorch · TensorFlow/Keras · XGBoost · Optuna · PINNs · FNO · GNNs · RL (PPO) · COMSOL · TCAD
 
 Research code for my neural solvers is kept private; the demos above run the trained models.
 
-[Website](https://avanish-singh.github.io) · [Google Scholar](https://scholar.google.com/citations?user=8dKXEyQAAAAJ) · [Email](mailto:ee22resch11004@iith.ac.in)
+[Website](https://avanish-singh.github.io) · [Google Scholar](https://scholar.google.com/citations?user=8dKXEyQAAAAJ) · [TensorTonic](https://www.tensortonic.com/profile/avi_01071999) · [Email](mailto:ee22resch11004@iith.ac.in)
